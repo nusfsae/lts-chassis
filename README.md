@@ -45,8 +45,8 @@ The runner assembles a temporary `+lts` package sandbox in `build/`
   (`validateConfig`), the `ChassisComponent` interface, and the
   `ChassisState` property names feeding the attitude telemetry channels.
   Renaming any of them is a **contract change** — see "Changing the
-  contract" on the [Contracts page](https://jyjh.github.io/lts/contracts/).
-- Details: <https://jyjh.github.io/lts/repo-split/>
+  contract" on the [Contracts page](https://nusfsae.github.io/docs/lts/repos-contracts/contracts/).
+- Details: <https://nusfsae.github.io/docs/lts/workflow-governance/decision-log/>
 
 ## Sprung and unsprung load transfer
 
@@ -66,3 +66,12 @@ Corner mass capabilities are cached by class, with live reflection for
 dynamic properties. Corner masses and mass-consistency checks are evaluated
 on every update, including after same-class corner replacement. The cache
 stores neither masses nor corner handles.
+
+## Documentation
+
+All LTS documentation lives at <https://nusfsae.github.io/docs/lts/> (source: [`nusfsae/docs`](https://github.com/nusfsae/docs)):
+
+- [Chassis component page](https://nusfsae.github.io/docs/lts/main-simulation/components/chassis/)
+- [Component Contracts](https://nusfsae.github.io/docs/lts/repos-contracts/contracts/)
+- [Repositories & Sync](https://nusfsae.github.io/docs/lts/repos-contracts/repos/)
+- [Repository Split Plan & Decision Log](https://nusfsae.github.io/docs/lts/workflow-governance/decision-log/)
